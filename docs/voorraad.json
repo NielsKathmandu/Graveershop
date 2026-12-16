@@ -1,7 +1,7 @@
 {
-  "bijgewerkt": "2026-12-16T17:14:19+00:00",
+  "bijgewerkt": "2026-12-16T23:28:14+00:00",
   "bron": "kathmandu.nl, lokale winkelvoorraad Amsterdam + Utrecht",
-  "aantal": 105,
+  "aantal": 104,
   "producten": [
     {
       "merk": "Klean Kanteen",
@@ -2721,58 +2721,6 @@
         "lak": "#EADBD6",
         "dop": "#EADBD7",
         "gravure": "#8F9497"
-      }
-    },
-    {
-      "merk": "Stanley",
-      "url": "https://www.kathmandu.nl/stanley-the-cafe-to-go-travel-mug-0-35l-100000108098-028239",
-      "naam": "Stanley The Café-To-Go Travel Mug 0,35L Dried Pine",
-      "prijs": 33.95,
-      "bestelcode": "028239",
-      "leverancierscode": "10-12080-041",
-      "kleur": "Donkergroen",
-      "afbeelding": "https://www.kathmandu.nl/pimages/cache/02/82/39/028239_1-1500-1500.jpg",
-      "afbeeldingen": [
-        "https://www.kathmandu.nl/pimages/cache/02/82/39/028239_1-1500-1500.jpg",
-        "https://www.kathmandu.nl/pimages/cache/02/82/39/028239_2-1500-1500.jpg",
-        "https://www.kathmandu.nl/pimages/cache/02/82/39/028239_3-1500-1500.jpg"
-      ],
-      "afmetingen_mm": {
-        "d": 77.6,
-        "h": 190.0
-      },
-      "omschrijving": "<p>Compacte geïsoleerde reisbeker</p><h3>Eigenschappen Stanley The Café-To-Go Travel Mug 0,35L</h3><ul><li>Gerecycled roestvrij staal BPA-vrij</li><li>Dubbelwandige vacuümisolatie</li><li>Houdt 4 uur warm</li><li>Houdt 24 uur koud</li><li>Praktisch draaghandvat</li><li>Past in de meeste bekerhouders</li><li>Vaatwasmachinebestendig</li><li>Levenslange garantie</li><li>Gewicht: 290g</li><li>Afmetingen: 77.6 x 77.6 x 190 mm</li></ul><p>De Café To-Go Travel Mug neem je elke dag mee als je op weg gaat, of dat nu in de stad is of op het platteland. Deze compacte reisbeker is ontwikkeld voor geweldige prestaties. Hij heeft een uniek 2-delig deksel dat volledig lekvrij is en waar je toch gemakkelijk aan drinkt, zodat je de beker gemakkelijk overal mee naartoe neemt. Deze beker houdt je drankjes 3 uur warm: perfect voor 's ochtends vroeg in de winter naar je werk te gaan. Ook houdt hij je drankje 16 uur lang koud, perfect voor een lekkere wandeling met een Iced Latte tijdens je lunchpauze in de zomer. Dit product is gemaakt van gerecycled roestvrij staal en volledig vaatwasmachinebestendig en past naadloos in jouw levensstijl.</p>",
-      "voorraad_per_winkel": {
-        "Amsterdam": 1,
-        "Utrecht": 0
-      },
-      "voorraad": 1,
-      "voorraadtabel_gevonden": true,
-      "lokale_afbeeldingen": [
-        "img/028239_1.jpg",
-        "img/028239_2.jpg",
-        "img/028239_3.jpg"
-      ],
-      "recht_foto": {
-        "pad": "img/028239_recht.jpg",
-        "cx": 0.498,
-        "cy": 0.738,
-        "w": 0.2527,
-        "h": 0.2268,
-        "lak": "#5D6A4F",
-        "dop": "#646F4F",
-        "gravure": "#D6D9DA",
-        "product_y0": 0.07,
-        "product_h": 0.86
-      },
-      "graveervlak_foto": {
-        "cx": 0.498,
-        "cy": 0.738,
-        "w": 0.2527,
-        "h": 0.2268,
-        "lak": "#5F6A4F",
-        "dop": "#626D51",
-        "gravure": "#D6D9DA"
       }
     },
     {
