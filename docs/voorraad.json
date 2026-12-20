@@ -1,7 +1,7 @@
 {
-  "bijgewerkt": "2026-12-20T12:13:06+00:00",
+  "bijgewerkt": "2026-12-20T17:21:21+00:00",
   "bron": "kathmandu.nl, lokale winkelvoorraad Amsterdam + Utrecht",
-  "aantal": 103,
+  "aantal": 104,
   "producten": [
     {
       "merk": "Klean Kanteen",
@@ -2159,9 +2159,9 @@
       "omschrijving": "<p>Isolerende eetwarenpot</p><h3>Eigenschappen Stanley The Adventure To-Go Food Jar 0,53L</h3><ul><li>Dubbelwandig vacuum isolatie</li><li>18/8 roetsvrij staal</li><li>BPA-vrij</li><li>Lekvrij</li><li>Gewicht: 360 gram</li><li>Inhoud: 0,53 liter</li><li>Afmetingen: 10 x 10 x 13,5 cm (L x B x H)</li><li>6 uur heet</li><li>6 uur koud</li><li>Geschikt voor vaatwasser</li></ul><p>Voor opeen werkdag of een vakantiedag is de thermos eetwarenpot ideaal om mee te nemen. Zo geniet je van warm of koud eten.Van macaroni met kaas tot stamppot, soep, vers fruit of pap, je favoriete hapjes neem je makkelijk mee. Het gestroomlijnde moderne ontwerp maakt dat de pot makkelijk vast te houden is en ook makkelijk weg te stoppen is in je tas.</p>",
       "voorraad_per_winkel": {
         "Amsterdam": 3,
-        "Utrecht": 6
+        "Utrecht": 5
       },
-      "voorraad": 9,
+      "voorraad": 8,
       "voorraadtabel_gevonden": true,
       "lokale_afbeeldingen": [
         "img/029047_1.jpg",
@@ -3933,6 +3933,56 @@
         "lak": "#46484A",
         "dop": "#3F4144",
         "gravure": "#D6D9DA"
+      }
+    },
+    {
+      "merk": "Stanley",
+      "url": "https://www.kathmandu.nl/stanley-the-transit-fliptop-mug-0-35l-100000113238-029000",
+      "naam": "Stanley The Transit Fliptop Mug 0,35L  Cream Gloss",
+      "prijs": 24.95,
+      "bestelcode": "029000",
+      "leverancierscode": "10-13063-013",
+      "kleur": "Wit",
+      "afbeelding": "https://www.kathmandu.nl/pimages/cache/02/90/00/029000_1-1500-1500.jpg",
+      "afbeeldingen": [
+        "https://www.kathmandu.nl/pimages/cache/02/90/00/029000_1-1500-1500.jpg",
+        "https://www.kathmandu.nl/pimages/cache/02/90/00/029000_2-1500-1500.jpg"
+      ],
+      "afmetingen_mm": {
+        "d": 69.0,
+        "h": 163.0
+      },
+      "omschrijving": "<p>Lichtgewicht en slank formaat thermosdrinkbeker.</p><h3>Eigenschappen Stanley Transit Fliptop Mug 0,35L</h3><ul><li>Slank design</li><li>4 uur heet</li><li>6 uur koud</li><li>18/8 gerecycled roestvrij staal</li><li>AeroLight™-technologie met gesponnen staal</li><li>Dubbelwandige vacuümisolatie</li><li>Lekvrij</li><li>Siliconen lipje op deksel</li><li>Siliconen footpad</li><li>Vaatwasmachinebestendig</li><li>BPA-vrij</li><li>Inhoud: 0,35 liter</li><li>Past in bekerhouder in auto's (diameter: 6,9 cm)</li><li>Afmetingen: 16,3 x 6,9 x 6,9 cm (h x b x d)</li><li>Gewicht: 180 gram</li></ul><p>De Transit Flip Top Mug van 0.47L is uitgerust met de premium AeroLight™-technologie en aanzienlijk lichter dan standaard roestvrij staal. De vederlichte isolatie van gesponnen staal houdt je drank urenlang op de juiste temperatuur. Bijpassende siliconen details aan het lipje en op de onderkant zorgen voor stille bewegingen bij openen, sluiten en neerzetten.</p><p>Deze beker is ontworpen voor woon-werkverkeer en is 33% lichter dan Stanley's standaard roestvrijstalen thermosflessen. Het geheim is Stanley's AeroLight™ vederlichte technologie die geen concessies doet aan duurzaamheid of thermische prestaties. Water blijft koud vanaf het moment van vertrek tot aan het einde van de dag. Het doordrinkdeksel sluit goed af voor lekvrij opbergen in de tas.</p>",
+      "voorraad_per_winkel": {
+        "Amsterdam": 1,
+        "Utrecht": 0
+      },
+      "voorraad": 1,
+      "voorraadtabel_gevonden": true,
+      "lokale_afbeeldingen": [
+        "img/029000_1.jpg",
+        "img/029000_2.jpg"
+      ],
+      "recht_foto": {
+        "pad": "img/029000_recht.jpg",
+        "cx": 0.498,
+        "cy": 0.6728,
+        "w": 0.234,
+        "h": 0.3125,
+        "lak": "#E6E4D8",
+        "dop": "#E4E0D2",
+        "gravure": "#3E4144",
+        "product_y0": 0.072,
+        "product_h": 0.858
+      },
+      "graveervlak_foto": {
+        "cx": 0.498,
+        "cy": 0.7252,
+        "w": 0.234,
+        "h": 0.2167,
+        "lak": "#E5E3D7",
+        "dop": "#E2DED1",
+        "gravure": "#3E4144"
       }
     },
     {
